@@ -1,6 +1,6 @@
 This page contains some examples of configurations for various frequent scenarios.
 In most cases connection part (login, pass, proxy) is omitted.    
-For more detailed description of each parameter see [./config/sample-configuration.properties](https://github.com/neowit/backup-force.com/blob/master/config/sample-configuration.properties)
+For more detailed description of each parameter see [./config/sample-configuration.properties](https://github.com/gigaguy/backup-force.com/blob/master/config/sample-configuration.properties)
 
 ## Scenario 1 - extracting specific fields
 Extract all data (unconditionally) from Account and Contact objects from Production organisation
@@ -53,7 +53,7 @@ sf.serverurl = https://test.salesforce.com
 ## Scenario 3 - all data from all objects
 Extract all data (unconditionally) from all objects objects from Production organisation
 
-Note: at the time of writing (v0.3.2) `backup-force.com` can not extract large Chatter/Content/Files (see [Limitations](https://github.com/neowit/backup-force.com#limitations)), so in salesforce Orgs with large Chatter/Content/Files we have to use extra condition and limit size of ContentVersion records.
+Note: at the time of writing (v0.3.2) `backup-force.com` can not extract large Chatter/Content/Files (see [Limitations](https://github.com/gigaguy/backup-force.com#limitations)), so in salesforce Orgs with large Chatter/Content/Files we have to use extra condition and limit size of ContentVersion records.
 
 ```properties
 # output details
@@ -183,7 +183,7 @@ Hooks allow to run user defined script at the following points in time:
 * after the end of the whole process (useful when more than 1 Object Type is exported)  
 
 Each script can be executed on its own or with user defined parameters.  
-Regardless of whether or not user defined parameters have been specified each script will be called with several predefined parameters, see [./config/sample-configuration.properties](https://github.com/neowit/backup-force.com/blob/master/config/sample-configuration.properties) for more details.
+Regardless of whether or not user defined parameters have been specified each script will be called with several predefined parameters, see [./config/sample-configuration.properties](https://github.com/gigaguy/backup-force.com/blob/master/config/sample-configuration.properties) for more details.
 
 Following example demonstrates config with user defined `global.after` script which receives 2 user defined parameters.
 
